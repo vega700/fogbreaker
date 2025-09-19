@@ -1,0 +1,12 @@
+{
+  "pdf": "corpus\\bupa_ashfield\\20120801__acqsc_report__agedcarequality.gov.au.pdf",
+  "doc_type": "acqsc_report",
+  "quotes": [
+    { "text": "All care recipients are as free as possible from pain", "page": 20, "flags": ["care","rn_24_7"] },
+    { "text": "Care recipients comfort and dignity during palliation is maintained", "page": 20, "flags": ["care","rn_24_7"] },
+    { "text": "Results show that care recipients receive adequate nourishment and hydration", "page": 21, "flags": ["care","rn_24_7"] },
+    { "text": "Care recipients receive adequate nourishment and hydration", "page": 21, "flags": ["care","rn_24_7"] },
+    { "text": "Bowel care is monitored each shift to ensure bowels open regularly", "page": 22, "flags": ["care","rn_24_7"] },
+    { "text": "Care recipients with challenging behaviours are managed effectively", "page": 22, "flags": ["care","rn_24_7"] }
+  ]
+}

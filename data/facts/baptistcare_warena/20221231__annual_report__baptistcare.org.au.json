@@ -1,0 +1,12 @@
+{
+  "pdf": "corpus\\baptistcare_warena\\20221231__annual_report__baptistcare.org.au.pdf",
+  "doc_type": "annual_report",
+  "quotes": [
+    { "text": "Vaccination offered excellent protection for our residents", "page": 2, "flags": ["care","rn_24_7"] },
+    { "text": "The care of our residents has remained paramount", "page": 2, "flags": ["care","rn_24_7"] },
+    { "text": "The new location offers a purpose-renovated residential home", "page": 3, "flags": ["care","rn_24_7"] },
+    { "text": "As this year closes, we choose hope and optimism", "page": 4, "flags": ["care","rn_24_7"] },
+    { "text": "Our Community Services teams have walked alongside people experiencing many personal challenges", "page": 4, "flags": ["care","rn_24_7"] },
+    { "text": "We know that through prayer, diligence and courage, BaptistCare is transforming lives, even on our hardest days", "page": 4, "flags": ["care","rn_24_7"] }
+  ]
+}

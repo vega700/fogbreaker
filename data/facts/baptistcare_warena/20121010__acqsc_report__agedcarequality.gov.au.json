@@ -1,0 +1,12 @@
+{
+  "pdf": "corpus\\baptistcare_warena\\20121010__acqsc_report__agedcarequality.gov.au.pdf",
+  "doc_type": "acqsc_report",
+  "quotes": [
+    { "text": "The home has an education and staff development system to provide staff with appropriate knowledge and skills", "page": 18, "flags": ["care","rn_24_7"] },
+    { "text": "Medical officers review residents regularly", "page": 18, "flags": ["care","rn_24_7"] },
+    { "text": "Observation and staff interview demonstrates medication is stored safely", "page": 20, "flags": ["care","rn_24_7"] },
+    { "text": "Care plans are developed for each resident including individualised interventions", "page": 20, "flags": ["care","rn_24_7"] },
+    { "text": "Complex wound management is carried out by registered nurses", "page": 21, "flags": ["care","rn_24_7"] },
+    { "text": "A range of skin protective devices are available", "page": 21, "flags": ["care","rn_24_7"] }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "pdf": "corpus\\bupa_ashfield\\20120831__acqsc_report__agedcarequality.gov.au.pdf",
+  "doc_type": "acqsc_report",
+  "quotes": [
+    { "text": "Registered nurses identify, assess, document and provide residents’ specialised nursing care needs", "page": 15, "flags": ["care","rn_24_7"] },
+    { "text": "Specialised nursing care provided at the home includes diabetic management", "page": 15, "flags": ["care","rn_24_7"] },
+    { "text": "Residents/representatives say they are satisfied with the specialised nursing care provided for residents", "page": 16, "flags": ["care","rn_24_7"] },
+    { "text": "Bupa Ashfield provides end of life care which respects residents’ privacy and dignity and ensures their comfort", "page": 17, "flags": ["care","rn_24_7"] },
+    { "text": "Religious representatives provide spiritual support according to the wishes of residents", "page": 17, "flags": ["care","rn_24_7"] },
+    { "text": "Residents’ skin integrity is protected through the use of regular showering or bathing", "page": 18, "flags": ["care","rn_24_7"] }
+  ]
+}

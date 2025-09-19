@@ -1,0 +1,12 @@
+{
+  "pdf": "corpus\\baptistcare_warena\\20120820__acqsc_report__agedcarequality.gov.au.pdf",
+  "doc_type": "acqsc_report",
+  "quotes": [
+    { "text": "The home has placed a significant focus on completing staff mandatory training and competency assessments", "page": 10, "flags": ["care","rn_24_7"] },
+    { "text": "The home has systems to support residents to be referred to appropriate health specialists", "page": 15, "flags": ["care","rn_24_7"] },
+    { "text": "Residents’ medication is managed safely and correctly", "page": 15, "flags": ["care","rn_24_7"] },
+    { "text": "Residents have podiatry, hairdressing, and nail care provided according to their identified needs", "page": 16, "flags": ["care","rn_24_7"] },
+    { "text": "The home also has manual handling equipment to assist with residents’ transfers", "page": 16, "flags": ["care","rn_24_7"] },
+    { "text": "Care staff reported they provide residents with toileting at regular intervals", "page": 17, "flags": ["care","rn_24_7"] }
+  ]
+}
